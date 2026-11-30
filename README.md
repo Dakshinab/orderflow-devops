@@ -32,7 +32,6 @@ Planned:
 - Terraform remote state (S3 + DynamoDB locking)
 - Automatic deploys, an approval gate, and a production namespace
 - Alert notifications (email or Slack)
-- Budget alert and auto-shutdown
 
 ## Cost decisions (and why)
 
@@ -52,7 +51,7 @@ Planned:
 - [x] Phase 4 - CI/CD: GitHub Actions builds and pushes the image to ECR (deploy is still manual; approval gate and prod promotion are planned)
 - [x] Phase 5 - Secrets management (SSM Parameter Store + Kubernetes Secrets)
 - [x] Phase 6 - Observability (Prometheus, Grafana, node-exporter, alert rules)
-- [ ] Phase 7 - Cost controls (budget alert, auto-shutdown)
+- [x] Phase 7 - Cost controls: $15 budget with email alerts, nightly 11 PM auto-stop of the server
 - [ ] Phase 8 - Final polish (diagram, evidence, LinkedIn post)
 
 ## Monitoring
